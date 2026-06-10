@@ -1,0 +1,19 @@
+body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; display: flex; justify-content: center; padding-top: 50px; }
+.container { background: white; padding: 2rem; border-radius: 12px; width: 100%; max-width: 400px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+h1 { text-align: center; color: #333; margin-bottom: 20px; }
+
+#task-form { display: flex; gap: 10px; margin-bottom: 20px; }
+input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 6px; }
+button { cursor: pointer; padding: 10px 15px; border: none; border-radius: 6px; background: #5c67f2; color: white; }
+
+.stats { display: flex; justify-content: space-between; font-size: 0.85rem; color: #666; margin-bottom: 10px; }
+
+ul { list-style: none; padding: 0; }
+li { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #eee; }
+.done { text-decoration: line-through; color: #aaa; }
+
+button.delete { background: #ff4d4d; }
+.task-text { cursor: pointer; flex-grow: 1; transition: 0.2s; }
+.done { text-decoration: line-through; color: #aaa; }
+.complete-btn { background: #2ecc71; margin-right: 5px; } /* Botón verde */
+.delete { background: #ff4d4d; }
